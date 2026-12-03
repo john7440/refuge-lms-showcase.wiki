@@ -14,6 +14,16 @@ Les projets et portfolios personnels gardent leur propre logique. Donner accès 
 
 Prenons un projet déjà visible dans un portfolio. Son auteur déplace la tâche « Revoir la navigation » de « À faire » vers « En cours ». Le mouvement avance la **révision de travail** du projet, qui sert à vérifier si le tableau a changé entre-temps. Il ne modifie ni la révision éditoriale du projet ni le contenu visible par les visiteurs.
 
+Deux vues du même projet de démonstration, en mode clair :
+
+**Côté auteur :** « Revoir la navigation » est en cours dans le tableau de travail.
+
+![Tableau privé Atlas des ateliers : colonnes À faire, En cours et Terminées](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/0a74babd1bb75662e5f858e29cd3efe1702cfd36/captures/08-projet-kanban.png)
+
+**Côté visiteur :** la fiche montre ce que l’auteur a choisi de publier, sans le tableau ni le nombre de tâches.
+
+![Fiche publique Atlas des ateliers : description et compétences, sans les tâches](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/0a74babd1bb75662e5f858e29cd3efe1702cfd36/captures/09-projet-public.png)
+
 Si deux onglets modifient le même tableau, une commande fondée sur une ancienne révision ne doit pas écraser le travail plus récent. Les vérifications couvrent ce conflit, l'indépendance entre les révisions et l'absence de données du Kanban dans la vue publique. On peut ainsi suivre du travail inachevé sans le montrer ni bloquer une modification éditoriale qui n'a rien à voir avec lui.
 
 ## Le compromis
