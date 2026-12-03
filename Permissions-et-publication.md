@@ -36,9 +36,9 @@ Enregistrer la sélection ne rend pas les projets privés publics et ne publie p
 
 **Côté visiteur :** sous « Atlas des ateliers », le projet mis à la une, on retrouve « Bibliothèque de ressources » et les compétences de Camille. Le projet non retenu et le brouillon privé ne figurent pas dans cette vue.
 
-![Sections publiques du portfolio de Camille : Bibliothèque de ressources et compétences classées par domaine](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/680c70ddb97d54c7bdebec12625237a89b2f058c/captures/13-portfolio-projets-competences.png)
+![Haut du portfolio public de Camille : profil et projet Atlas des ateliers mis en avant](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/23e658c56212d37a12f213ff1623802554e7d8b0/captures/04-portfolio.png)
 
-[Voir un exemple de portfolio public](https://github.com/john7440/refuge-lms-showcase/blob/main/captures/04-portfolio.png)
+![Sections publiques du portfolio de Camille : Bibliothèque de ressources et compétences classées par domaine](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/680c70ddb97d54c7bdebec12625237a89b2f058c/captures/13-portfolio-projets-competences.png)
 
 ## Le compromis
 
