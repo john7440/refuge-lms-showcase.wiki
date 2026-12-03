@@ -9,6 +9,7 @@ Refuge LMS réunit deux usages qui se croisent : apprendre et montrer ce qu’on
 - [Architecture générale](https://github.com/john7440/refuge-lms-showcase/wiki/Architecture-generale) : pourquoi garder un seul backend métier et séparer certains processus en exploitation.
 - [Parcours et sessions](https://github.com/john7440/refuge-lms-showcase/wiki/Parcours-et-sessions) : comment faire évoluer un parcours sans réécrire ce qu’une promotion a suivi.
 - [Permissions et publication](https://github.com/john7440/refuge-lms-showcase/wiki/Permissions-et-publication) : qui peut agir sur une session, lire un projet ou voir un portfolio.
+- [Confiance et exploitation](https://github.com/john7440/refuge-lms-showcase/wiki/Confiance-et-exploitation) : du support à la supervision, en passant par les signalements et les règles configurables.
 - [Tests et exploitation](https://github.com/john7440/refuge-lms-showcase/wiki/Tests-et-exploitation) : comment vérifier les comportements métier, l’interface et la reprise en cas de panne.
 
 Les exemples utilisent des données fictives. Ces pages présentent les décisions et leurs compromis sans exposer le code privé ni les paramètres d’exploitation.
