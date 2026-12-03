@@ -2,6 +2,10 @@
 
 Refuge LMS réunit deux usages qui se croisent : apprendre et montrer ce qu’on sait faire, d’un côté ; organiser des formations et suivre leur déroulement, de l’autre. Ce wiki explique les décisions qui permettent de faire cohabiter ces usages.
 
+**Pour commencer : [De la conception à la session : lancer une formation](https://github.com/john7440/refuge-lms-showcase/wiki/Lancer-une-formation).** Un exemple illustré qui montre comment un organisme publie un parcours, lance une session et prépare la promotion suivante sans réécrire la première.
+
+## Les choix d'architecture
+
 - [Architecture générale](https://github.com/john7440/refuge-lms-showcase/wiki/Architecture-generale) : pourquoi garder un seul backend métier et séparer certains processus en exploitation.
 - [Parcours et sessions](https://github.com/john7440/refuge-lms-showcase/wiki/Parcours-et-sessions) : comment faire évoluer un parcours sans réécrire ce qu’une promotion a suivi.
 - [Permissions et publication](https://github.com/john7440/refuge-lms-showcase/wiki/Permissions-et-publication) : qui peut agir sur une session, lire un projet ou voir un portfolio.
