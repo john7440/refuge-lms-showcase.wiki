@@ -28,6 +28,12 @@ La première promotion participe à un atelier HTML. Les deux captures ci-dessou
 
 ![Feuille du formateur pour le même atelier : trois apprenants, leurs présences et leurs confirmations](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/ad55a7a7b8edb5026e85ee9179a32efdd344ba2f/captures/11-emargement-formateur.png)
 
+### Échanger dans la conversation de la session
+
+Avant ce même atelier, Alex annonce que la séance de 9 h passe en salle B12. Camille accuse réception. Les participants autorisés peuvent ouvrir le fil depuis la page de la session, sans quitter leur espace de formation. Le bouton « Ouvrir dans la messagerie » permet de retrouver la même conversation dans la boîte de réception.
+
+![Conversation de la session : Alex annonce que l’atelier HTML passe en salle B12 et Camille confirme avoir vu le message](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/2cd112e3098cff10ef29c65fe0858a24939c685e/captures/14-messagerie-session.png)
+
 ## 4. Préparer la promotion suivante
 
 Après la première session, l'équipe décide d'ajouter un atelier pratique. Elle publie une V2 du parcours et la choisit pour la prochaine session. La première promotion reste rattachée à la V1 : on peut encore expliquer ce qu'elle a réellement suivi, sans devoir reconstituer l'ancien programme à partir du brouillon actuel.
