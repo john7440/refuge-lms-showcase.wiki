@@ -26,6 +26,16 @@ Deux vues du même projet de démonstration, en mode clair :
 
 Si deux onglets modifient le même tableau, une commande fondée sur une ancienne révision ne doit pas écraser le travail plus récent. Les vérifications couvrent ce conflit, l'indépendance entre les révisions et l'absence de données du Kanban dans la vue publique. On peut ainsi suivre du travail inachevé sans le montrer ni bloquer une modification éditoriale qui n'a rien à voir avec lui.
 
+## Choisir ses projets sans changer leur visibilité
+
+Camille prépare son portfolio. Elle retient « Atlas des ateliers » et « Bibliothèque de ressources ». « Carnet des sentiers » est public, mais elle peut choisir de ne pas l’afficher dans cette vitrine. Le brouillon privé est visible dans le sélecteur pour l’auteur, mais ne peut pas être coché.
+
+![Sélection des projets du portfolio : deux projets publics cochés et un projet privé non sélectionnable](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/ad55a7a7b8edb5026e85ee9179a32efdd344ba2f/captures/12-portfolio-selection.png)
+
+Enregistrer la sélection ne rend pas les projets privés publics et ne publie pas le portfolio. Le visiteur ne voit que la sélection que l’auteur a choisi de présenter une fois le portfolio publié.
+
+[Voir un exemple de portfolio public](https://github.com/john7440/refuge-lms-showcase/blob/main/captures/04-portfolio.png)
+
 ## Le compromis
 
 Cette séparation coûte plus cher à spécifier et à tester qu’un simple « admin ou utilisateur ». Elle évite qu’un pouvoir de coordination devienne automatiquement un droit de voir les travaux ou réponses de toute une promotion. Parmi les cas de régression à couvrir : un membre quitte une organisation, un mandat change, ou un portfolio repasse en privé.

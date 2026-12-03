@@ -16,7 +16,19 @@ Un administrateur habilité choisit la V1 publiée pour créer la session au nom
 
 *Les deux captures montrent des écrans réels avec des données de démonstration. Elles illustrent les étapes sans représenter la même session.*
 
-## 3. Préparer la promotion suivante
+## 3. Suivre les présences pendant la formation
+
+La première promotion participe à un atelier HTML. Les deux captures ci-dessous montrent la même séance, avec des comptes fictifs.
+
+**Côté apprenant**, Camille voit la séance et la date limite. La confirmation porte sur son propre émargement.
+
+![Confirmation d’émargement : horaire de l’atelier HTML, date limite et bouton de confirmation](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/ad55a7a7b8edb5026e85ee9179a32efdd344ba2f/captures/10-emargement-apprenant.png)
+
+**Côté formateur**, la feuille distingue la présence renseignée par l’équipe et la confirmation de l’apprenant. Camille est présente mais n’a pas encore confirmé ; Noé a confirmé ; la présence de Lina reste à renseigner.
+
+![Feuille du formateur pour le même atelier : trois apprenants, leurs présences et leurs confirmations](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/ad55a7a7b8edb5026e85ee9179a32efdd344ba2f/captures/11-emargement-formateur.png)
+
+## 4. Préparer la promotion suivante
 
 Après la première session, l'équipe décide d'ajouter un atelier pratique. Elle publie une V2 du parcours et la choisit pour la prochaine session. La première promotion reste rattachée à la V1 : on peut encore expliquer ce qu'elle a réellement suivi, sans devoir reconstituer l'ancien programme à partir du brouillon actuel.
 
