@@ -2,6 +2,8 @@
 
 Un organisme prépare une initiation au développement web. Il veut animer la première promotion dès maintenant, mais sait qu'il fera évoluer les exercices à partir des retours. Comment améliorer la prochaine formation sans modifier celle que les premiers apprenants ont suivie ?
 
+[Préparer le parcours](#1-préparer-et-publier-un-parcours) · [Planifier la session](#2-ouvrir-la-session-et-planifier-les-activités) · [Suivre la formation](#3-suivre-les-présences-pendant-la-formation) · [Préparer la promotion suivante](#4-préparer-la-promotion-suivante)
+
 ## 1. Préparer et publier un parcours
 
 L'équipe assemble les modules et les activités dans un brouillon. Une fois le programme prêt, elle publie la V1. Dans l'espace de l'organisme, les responsables retrouvent les parcours et les sessions au même endroit.
@@ -54,7 +56,19 @@ Après validation, Refuge LMS calcule le score. Dans cet exemple, la correction 
 
 ## 4. Préparer la promotion suivante
 
-Après la première session, l'équipe décide d'ajouter un atelier pratique. Elle publie une V2 du parcours et la choisit pour la prochaine session. La première promotion reste rattachée à la V1 : on peut encore expliquer ce qu'elle a réellement suivi, sans devoir reconstituer l'ancien programme à partir du brouillon actuel.
+### Recueillir les retours sur le module
+
+À la fin de la session, Camille répond au questionnaire sur les ateliers HTML. Elle donne une note globale et suggère de prévoir plus de temps pour tester le formulaire au clavier. Dans la campagne « non individualisée » de cet exemple, Refuge LMS utilise l’identité pour gérer la participation, sans l’associer aux réponses dans les résultats ordinaires destinés à l’équipe. Le texte libre peut néanmoins identifier indirectement son auteur.
+
+![Questionnaire de satisfaction : note globale, avis sur le temps de pratique et suggestion facultative](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/135b552ce1143099557790f04a8759860fe6300e/captures/22-questionnaire-satisfaction.png)
+
+Après la clôture, Alex consulte les trois réponses de démonstration. La moyenne est bonne (8,7 sur 10), mais les avis sur le temps de pratique sont partagés. Le tableau permet de voir ce contraste et de lire des suggestions concrètes.
+
+![Synthèse de la même campagne : trois réponses exploitables, répartition des notes et commentaires sur la pratique](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/135b552ce1143099557790f04a8759860fe6300e/captures/23-bilan-satisfaction.png)
+
+### Publier une nouvelle version
+
+L’équipe décide d’allonger le temps consacré aux tests au clavier et d’ajouter un exemple de libellé de formulaire. Elle publie la V2 du parcours pour la prochaine session. La première promotion reste rattachée à la V1 : on peut encore expliquer ce qu’elle a réellement suivi sans reconstituer l’ancien programme à partir du brouillon actuel.
 
 ```mermaid
 flowchart TD
