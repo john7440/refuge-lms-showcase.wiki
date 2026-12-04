@@ -2,7 +2,9 @@
 
 Refuge LMS réunit deux usages qui se croisent : apprendre et montrer ce qu’on sait faire, d’un côté ; organiser des formations et suivre leur déroulement, de l’autre. Ce wiki explique les décisions qui permettent de faire cohabiter ces usages.
 
-**Pour commencer : [De la conception à la session : lancer une formation](https://github.com/john7440/refuge-lms-showcase/wiki/Lancer-une-formation).** Un exemple illustré qui montre comment un organisme publie un parcours, lance une session et prépare la promotion suivante sans réécrire la première.
+**Pour commencer : [De la conception à la session : lancer une formation](https://github.com/john7440/refuge-lms-showcase/wiki/Lancer-une-formation).** Suivez la première promotion, de la publication du parcours aux retours qui permettent de préparer la suivante.
+
+Pour voir les écrans en dehors de ce cas, ouvrez la [galerie de Refuge LMS](https://github.com/john7440/refuge-lms-showcase/blob/main/docs/Galerie.md).
 
 ## Les choix d'architecture
 
