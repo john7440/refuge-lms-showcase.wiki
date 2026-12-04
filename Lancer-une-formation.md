@@ -42,6 +42,16 @@ Les deux contributions restent dans la même période du livret. L’auto-évalu
 
 ![Livret de suivi : auto-évaluation de Camille et bilan pédagogique d’Alex pour la période du 3 au 7 novembre](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/7c86472fe699baf22099b35d0a4ee44750e13b07/captures/19-livret-de-suivi.png)
 
+### Vérifier ses acquis avec une évaluation
+
+Après le conseil d’Alex dans le livret, Camille passe une courte évaluation sur les formulaires accessibles. Elle doit reconnaître les choix qui aident à utiliser un formulaire au clavier et avec un lecteur d’écran. Elle sélectionne deux réponses, puis valide sa tentative.
+
+![Tentative de Camille avant validation : associer un libellé à chaque champ et garder le focus visible](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/15aab94f690d6707031361e9a11bcbb148a8af21/captures/20-evaluation-reponses.png)
+
+Après validation, Refuge LMS calcule le score. Dans cet exemple, la correction est visible : Camille retrouve ses choix et voit lesquels sont corrects. Le livret conserve le conseil personnalisé d’Alex ; l’évaluation vérifie ici une notion précise.
+
+![Résultat de la même tentative : score de 2 sur 2 et revue des réponses](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/15aab94f690d6707031361e9a11bcbb148a8af21/captures/21-evaluation-correction.png)
+
 ## 4. Préparer la promotion suivante
 
 Après la première session, l'équipe décide d'ajouter un atelier pratique. Elle publie une V2 du parcours et la choisit pour la prochaine session. La première promotion reste rattachée à la V1 : on peut encore expliquer ce qu'elle a réellement suivi, sans devoir reconstituer l'ancien programme à partir du brouillon actuel.
