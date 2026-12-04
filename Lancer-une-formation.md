@@ -34,6 +34,14 @@ Avant ce même atelier, Alex annonce que la séance de 9 h passe en salle B12. C
 
 ![Conversation de la session : Alex annonce que l’atelier HTML passe en salle B12 et Camille confirme avoir vu le message](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/2cd112e3098cff10ef29c65fe0858a24939c685e/captures/14-messagerie-session.png)
 
+### Garder une trace avec le livret de suivi
+
+Après l’atelier HTML, Camille consigne ce qu’elle sait faire et ce qu’elle aimerait encore travailler. Alex complète le bilan partagé : il note qu’elle sait structurer sa page et lui propose de créer un formulaire avec des libellés explicites, puis de le tester au clavier.
+
+Les deux contributions restent dans la même période du livret. L’auto-évaluation est celle de Camille ; l’équipe pédagogique renseigne ses observations et ses conseils dans un espace distinct.
+
+![Livret de suivi : auto-évaluation de Camille et bilan pédagogique d’Alex pour la période du 3 au 7 novembre](https://raw.githubusercontent.com/john7440/refuge-lms-showcase/7c86472fe699baf22099b35d0a4ee44750e13b07/captures/19-livret-de-suivi.png)
+
 ## 4. Préparer la promotion suivante
 
 Après la première session, l'équipe décide d'ajouter un atelier pratique. Elle publie une V2 du parcours et la choisit pour la prochaine session. La première promotion reste rattachée à la V1 : on peut encore expliquer ce qu'elle a réellement suivi, sans devoir reconstituer l'ancien programme à partir du brouillon actuel.
