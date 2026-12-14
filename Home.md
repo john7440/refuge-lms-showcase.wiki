@@ -1,5 +1,7 @@
 # Pourquoi Refuge LMS est construit comme ça
 
+**Français** · [English](English)
+
 Refuge LMS réunit deux usages qui se croisent : apprendre et montrer ce qu’on sait faire, d’un côté ; organiser des formations et suivre leur déroulement, de l’autre. Ce wiki explique les décisions qui permettent de faire cohabiter ces usages.
 
 **Pour commencer : [De la conception à la session : lancer une formation](https://github.com/john7440/refuge-lms-showcase/wiki/Lancer-une-formation).** Suivez la première promotion, de la publication du parcours aux retours qui permettent de préparer la suivante.

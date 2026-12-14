@@ -1,5 +1,7 @@
 # Parcours et sessions : distinguer conception et déroulement
 
+**Français** · [English](Learning-paths-and-sessions)
+
 ## Le problème
 
 Un formateur doit pouvoir améliorer un parcours pour la prochaine promotion sans modifier ce que la promotion actuelle a reçu. Il faut aussi permettre aux équipes de suivre la session : calendrier, activités, émargement, évaluations et feedback.

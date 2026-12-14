@@ -1,5 +1,7 @@
 # Architecture générale
 
+**Français** · [English](Architecture-overview)
+
 ## Un monolithe modulaire
 
 L’interface Angular parle à une API Django REST. Côté Django, les domaines restent distincts : parcours, sessions, émargement, évaluations, feedback, organisations, projets et portfolios. PostgreSQL est la référence pour les données métier.

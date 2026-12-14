@@ -1,5 +1,7 @@
 # De la conception à la session : lancer une formation
 
+**Français** · [English](Launching-a-training-course)
+
 Un organisme prépare une initiation au développement web. Il veut animer la première promotion dès maintenant, mais sait qu'il fera évoluer les exercices à partir des retours. Comment améliorer la prochaine formation sans modifier celle que les premiers apprenants ont suivie ?
 
 [Préparer le parcours](#1-préparer-et-publier-un-parcours) · [Planifier la session](#2-ouvrir-la-session-et-planifier-les-activités) · [Suivre la formation](#3-suivre-les-présences-pendant-la-formation) · [Préparer la promotion suivante](#4-préparer-la-promotion-suivante)
