@@ -17,8 +17,8 @@ The reference environment separates web traffic from recurring jobs. Migrations 
 
 ## What was verified in isolation
 
-- A deliberately failed migration stopped deployment before the new application version was brought online. Recovery required an explicit action.
-- A separate rollback exercise returned to the previous application version after a schema-compatible deployment. This does not imply arbitrary migration reversal.
-- A backup was restored to a fresh target and checked with application reads.
+- A deliberately failed migration stopped deployment before the new application version was brought online. Recovery required an explicit action
+- A separate rollback exercise returned to the previous application version after a schema-compatible deployment. This does not imply arbitrary migration reversal
+- A backup was restored to a fresh target and checked with application reads
 
 These exercises establish isolated recovery behaviour, not production uptime. Screenshots use fictional data and do not establish adoption, production availability or regulatory compliance.
