@@ -2,6 +2,8 @@
 
 [Français](Parcours-et-sessions) · **English**
 
+**Watch in French** · [Compare Lou’s progress with Noé’s](https://john7440.github.io/refuge-lms-showcase/#episode-07) · [All episodes](https://github.com/john7440/refuge-lms-showcase/wiki/Code-trails)
+
 ## Design and delivery are separate
 
 Trainers must be able to improve the next cohort’s learning path without changing what the current cohort received. Meanwhile, session teams need a calendar and a way to track activities, attendance, assessments and feedback.

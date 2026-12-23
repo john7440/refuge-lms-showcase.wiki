@@ -2,6 +2,8 @@
 
 [Français](Lancer-une-formation) · **English**
 
+**Watch in French** · [See why each cohort keeps its own course version](https://john7440.github.io/refuge-lms-showcase/#episode-06) · [All episodes](https://github.com/john7440/refuge-lms-showcase/wiki/Code-trails)
+
 An organisation prepares a web development introduction. It wants to start the first cohort now and refine the exercises from feedback, without changing what that cohort actually received.
 
 [Publish a learning path](#1-publish-a-learning-path) · [Plan the session](#2-open-and-plan-the-session) · [Track attendance](#3-track-attendance-and-progress) · [Prepare the next cohort](#4-prepare-the-next-cohort)

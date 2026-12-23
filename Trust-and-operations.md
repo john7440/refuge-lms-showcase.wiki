@@ -2,6 +2,8 @@
 
 [Français](Confiance-et-exploitation) · **English**
 
+**Watch in French** · [See how Lou chooses what to publish](https://john7440.github.io/refuge-lms-showcase/#episode-13) · [All episodes](https://github.com/john7440/refuge-lms-showcase/wiki/Code-trails)
+
 Publishing a portfolio, asking for help and reporting a message have different owners and access rules. These screenshots use demonstration data and do not show a live production instance.
 
 ## Ask for help inside Refuge LMS

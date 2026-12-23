@@ -2,6 +2,8 @@
 
 [Français](Architecture-generale) · **English**
 
+**Watch in French** · [Follow a click from the interface to the server](https://john7440.github.io/refuge-lms-showcase/#episode-02) · [All episodes](https://github.com/john7440/refuge-lms-showcase/wiki/Code-trails)
+
 ## A modular monolith
 
 Angular communicates with a Django REST API. Django keeps separate domains for learning paths, sessions, attendance, assessments, feedback, organisations, projects and portfolios. PostgreSQL is the source of truth for business data.

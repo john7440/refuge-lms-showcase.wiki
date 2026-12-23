@@ -1,5 +1,9 @@
 **[Accueil](Home)**
 
+**[▶ Galerie interactive](https://john7440.github.io/refuge-lms-showcase/)**
+
+[Les sentiers du code · 18 épisodes](Les-sentiers-du-code)
+
 - [Architecture générale](Architecture-generale)
 - [Lancer une formation](Lancer-une-formation)
 - [Parcours et sessions](Parcours-et-sessions)
@@ -10,6 +14,10 @@
 ---
 
 **[English](English)**
+
+**[▶ Interactive gallery (FR)](https://john7440.github.io/refuge-lms-showcase/)**
+
+[Guide to all 18 episodes](Code-trails)
 
 - [Architecture overview](Architecture-overview)
 - [Launching a training course](Launching-a-training-course)

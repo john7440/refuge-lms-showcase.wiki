@@ -2,6 +2,8 @@
 
 [Français](Tests-et-exploitation) · **English**
 
+**Watch in French** · [Explore the checks before a release](https://john7440.github.io/refuge-lms-showcase/#episode-18) · [All episodes](https://github.com/john7440/refuge-lms-showcase/wiki/Code-trails)
+
 | Layer | What it checks |
 | --- | --- |
 | Django tests | Business rules, access control and API integration |

@@ -2,6 +2,8 @@
 
 **Français** · [English](Architecture-overview)
 
+**Animation** · [Épisode 02 — Le voyage d’un clic](https://john7440.github.io/refuge-lms-showcase/#episode-02) · [Tous les épisodes](https://github.com/john7440/refuge-lms-showcase/wiki/Les-sentiers-du-code)
+
 ## Un monolithe modulaire
 
 L’interface Angular parle à une API Django REST. Côté Django, les domaines restent distincts : parcours, sessions, émargement, évaluations, feedback, organisations, projets et portfolios. PostgreSQL est la référence pour les données métier.

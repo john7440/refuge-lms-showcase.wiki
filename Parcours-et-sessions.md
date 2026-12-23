@@ -2,6 +2,8 @@
 
 **Français** · [English](Learning-paths-and-sessions)
 
+**Animation** · [Épisode 07 — Chacun son rythme](https://john7440.github.io/refuge-lms-showcase/#episode-07) · [Tous les épisodes](https://github.com/john7440/refuge-lms-showcase/wiki/Les-sentiers-du-code)
+
 ## Le problème
 
 Un formateur doit pouvoir améliorer un parcours pour la prochaine promotion sans modifier ce que la promotion actuelle a reçu. Il faut aussi permettre aux équipes de suivre la session : calendrier, activités, émargement, évaluations et feedback.

@@ -2,6 +2,8 @@
 
 [Français](Permissions-et-publication) · **English**
 
+**Watch in French** · [See who can open a private project](https://john7440.github.io/refuge-lms-showcase/#episode-10) · [All episodes](https://github.com/john7440/refuge-lms-showcase/wiki/Code-trails)
+
 ## A role is not enough
 
 One person may belong to an organisation, work on a particular session and own personal projects. Permissions combine role, resource and context: organisation membership, session assignment or project sharing. The API checks access; the interface uses it to show available actions.

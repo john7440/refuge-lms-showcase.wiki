@@ -2,6 +2,8 @@
 
 **Français** · [English](Permissions-and-publishing)
 
+**Animation** · [Épisode 10 — Qui peut ouvrir cette porte ?](https://john7440.github.io/refuge-lms-showcase/#episode-10) · [Tous les épisodes](https://github.com/john7440/refuge-lms-showcase/wiki/Les-sentiers-du-code)
+
 ## Le rôle ne suffit pas
 
 Une personne peut faire partie d’un organisme, intervenir sur une session précise et posséder en parallèle des projets personnels. Les permissions combinent le rôle, la ressource et le contexte : appartenance à une organisation, affectation à une session ou partage d’un projet. L’API vérifie les droits ; l’interface s’en sert pour afficher les actions disponibles.
